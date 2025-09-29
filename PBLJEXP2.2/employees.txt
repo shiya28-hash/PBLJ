@@ -1,0 +1,2 @@
+1002,Shiyabrinta,20000.0
+1003,Chanchal,20000.0
